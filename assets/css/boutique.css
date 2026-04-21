@@ -1,0 +1,265 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body {
+  background: #1a0344;;
+  color: #333;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+.header p {
+  color: white;
+}
+
+/* BOUTON AJOUT */
+.btn-add {
+  background: #ff7a00;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-add:hover {
+  background: #e66a00;
+}
+
+/* LISTE */
+.shops {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* ITEM */
+.shop-item {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.shop-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* IMAGE */
+.shop-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 15px;
+  border: 2px solid #ff7a00;
+}
+
+/* NOM */
+.shop-name {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* POPUP */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CONTENU POPUP */
+.popup-content {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 500px;
+  animation: fadeIn 0.3s ease;
+}
+
+.popup-content h2 {
+  margin-bottom: 15px;
+}
+
+/* INPUT */
+.popup-content input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* BOUTON FORM */
+.popup-content button {
+  width: 100%;
+  padding: 10px;
+  background: #ff7a00;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.popup-content button:hover {
+  background: #e66a00;
+}
+
+/* BOUTON FERMER */
+.close {
+  float: right;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.subtitle {
+  font-size: 13px;
+  color: #777;
+}
+
+.shop-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.shop-products {
+  font-size: 13px;
+  color: #999;
+}
+
+.arrow {
+  margin-left: auto;
+  font-size: 18px;
+  color: #bbb;
+}
+/* STATS */
+.stats {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stat-box {
+  flex: 1;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.stat-box h3 {
+  font-size: 22px;
+  color: #ff7a00;
+}
+
+/* SEARCH */
+.search-box {
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  font-size: 14px;
+}
+.file-label {
+  display: inline-block;
+  padding: 10px 15px;
+  background: #ff7a00;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.preview-img {
+  display: none;
+  width: 40px;
+  height: 40px;
+  /* border-radius: 50%; */
+  margin-top: 10px;
+  object-fit: cover;
+  border: 2px solid #ff7a00;
+}
+.popup-content form {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 colonnes égales */
+  gap: 15px; /* espace entre les champs */
+}
+
+.popup-content form input,
+.popup-content form textarea,
+.popup-content form .file-wrapper {
+  width: 100%;
+}
+
+/* textarea prend toute la largeur (2 colonnes) */
+.popup-content form textarea {
+  grid-column: 1 / span 2;
+  resize: none;
+}
+
+/* le bouton prend toute la largeur (2 colonnes) */
+.popup-content form button {
+  grid-column: 1 / span 2;
+}
+
+/* pour le label + input file */
+.file-wrapper {
+  display: flex;
+  flex-direction: column;
+  grid-column: 1 / span 2;
+}

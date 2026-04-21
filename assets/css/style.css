@@ -1,0 +1,50 @@
+body{
+    font-family: Arial;
+    background:#f4f6f5;
+}
+
+.sidebar{
+    width:240px;
+    height:100vh;
+    background:#087830;
+    position:fixed;
+    padding:20px;
+}
+
+.sidebar h2{
+    color:white;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    padding:10px;
+    margin:10px 0;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+.sidebar a:hover{
+    background:#0da54b;
+}
+
+.content{
+    margin-left:260px;
+    padding:30px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 2px 10px rgba(0,0,0,0.1);
+    margin-bottom:20px;
+}
+
+.btn{
+    background:#087830;
+    color:white;
+    padding:8px 15px;
+    border:none;
+    border-radius:6px;
+}

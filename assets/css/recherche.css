@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+/* TIROIR DU PANIER */
+        .cart-drawer {
+            position: fixed; top: 0; right: -400px; width: 400px; height: 100%;
+            background: white; box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+            transition: 0.4s cubic-bezier(0.16, 1, 0.3, 1); z-index: 1000; display: flex; flex-direction: column;
+        }
+        .cart-drawer.open { right: 0; }
+        
+        .cart-overlay {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5); display: none; z-index: 999; backdrop-filter: blur(4px);
+        }
+
+        #cart-count { background: #ff4757; color: white; border-radius: 50%; padding: 2px 6px; font-size: 11px; position: absolute; top: -5px; right: -5px; border: 2px solid white; }
+
+        /* DESIGN DES ITEMS (Ce que tu as demandé) */
+        #cart-items-container { padding: 15px; flex: 1; overflow-y: auto; }
+
+        .cart-item {
+            display: flex; align-items: center; background: #fff; padding: 10px;
+            border-radius: 8px; border: 1px solid #f0f0f0; margin-bottom: 12px;
+        }
+
+        .cart-item-img { width: 50px; height: 50px; min-width: 50px; margin-right: 15px; }
+        .cart-item-img img { width: 100%; height: 100%; object-fit: cover; border-radius: 4px; }
+
+        .cart-item-info { flex: 1; }
+        .cart-item-info h4 { font-size: 0.9rem; margin: 0; color: #333; font-weight: 700; }
+        .cart-item-info p { font-size: 0.8rem; color: #666; margin: 4px 0 0; }
+
+        .cart-item-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+
+        .btn-buy-small { background: #0f172a; color: white; border: none; padding: 4px 12px; border-radius: 20px; font-size: 0.7rem; cursor: pointer; font-weight: 600; }
+        .btn-delete { background: none; border: none; color: #ef4444; cursor: pointer; font-size: 1rem; }
+
+        /* FOOTER DU PANIER */
+        .cart-footer { background: #f8fafc; border-top: 1px solid #eee; }
+        .btn-free { background: #f1f5f9; color: #64748b; border: none; padding: 12px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+        .btn-service { background: #22c55e; color: white; border: none; padding: 12px; border-radius: 8px; font-weight: 600; cursor: pointer; text-decoration: underline; }
+        /* HEADER */
+.header {
+  position: sticky; /* 🔥 Active-le pour voir l'effet quand tu scrolles */
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+
+  /* On remplace #7c3aed par sa valeur RGBA. 
+     Le 0.8 veut dire 80% de couleur et 20% de transparence.
+  */
+  background: rgba(124, 58, 237, 0.8); 
+  
+  /* L'effet de flou magique */
+  backdrop-filter: blur(12px); 
+  -webkit-backdrop-filter: blur(12px); /* Obligatoire pour Safari/iPhone */
+  
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  color: white;
+  
+  /* Optionnel : une petite ombre pour décoller le header du contenu */
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  background: linear-gradient(135deg, #f59e0b, #fbbf24);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.search-box {
+  display: flex;
+  width: 40%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px 0 0 8px;
+  border: none;
+  outline: none;
+}
+
+.search-box button {
+  background: #f59e0b;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #d97706;
+}
+
+.icons {
+  display: flex;
+  align-items: center; /* Aligne verticalement les icônes et le texte "Bonjour" */
+  gap: 25px;
+}
+
+/* On cible .fa-solid pour être sûr de ne pas rater les icônes v6 */
+.icons i, 
+.icons .fa-solid, 
+.icons .fa {
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.3s;
+  display: inline-block; /* Garantit que la transition fonctionne bien */
+  font-weight: 900;      /* CRUCIAL pour Font Awesome 6 Solid */
+}
+
+.icons i:hover {
+  color: #f59e0b;
+  transform: scale(1.1); /* Petit effet de zoom au survol pour le côté pro */
+}
+
+.cart {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.count {
+  position: absolute;
+  top: -8px;
+  right: -12px; /* Ajusté légèrement pour ne pas coller à l'icône */
+  background: #ef4444;
+  color: white;
+  font-size: 11px;
+  min-width: 18px; /* Assure que le rond reste rond même avec un seul chiffre */
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: bold;
+  border: 2px solid white; /* Ajoute un petit contour blanc pour détacher le badge */
+}

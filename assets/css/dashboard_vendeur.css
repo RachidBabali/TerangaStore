@@ -1,0 +1,465 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* VARIABLES */
+:root {
+    --primary: #0f172a;
+    --accent: #f59e0b;
+    --bg: #f8fafc;
+    --text: #1e293b;
+    --muted: #64748b;
+
+    --radius: 12px;
+    --shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+}
+
+/* ================= MAIN ================= */
+.main-content {
+    width: 100%;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+/* ================= TOPBAR ================= */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 20px 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 30px;
+}
+
+.topbar h1 {
+    font-size: 1.2rem;
+    color: var(--primary);
+}
+
+.user-info-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--muted);
+}
+
+/* BOUTON */
+.logout-btn {
+    background: #fee2e2;
+    color: #ef4444;
+    padding: 8px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #fecaca;
+}
+
+/* ================= CARDS ================= */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+/* ================= TABLE ================= */
+.table-section {
+    background: white;
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.table-section h2 {
+    font-size: 1.1rem;
+    color: var(--text);
+}
+
+/* BOUTON AJOUT */
+.add-btn {
+    background: var(--primary);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: var(--accent);
+    color: var(--primary);
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    text-align: left;
+    padding: 15px;
+    background: #f1f5f9;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    color: var(--text);
+}
+
+tr:hover td {
+    background: #fafafa;
+}
+/* Style des badges de statut */
+.badge-status {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* Stock suffisant : Vert */
+.status-ok {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+/* Stock faible (<= 5) : Rouge/Orange */
+.status-low {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+/* La grille qui crée les colonnes */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Crée les colonnes automatiquement */
+    gap: 20px;
+}
+
+/* Style de chaque carte produit */
+.product-card {
+    background: #fff;
+    border: 1px solid #f1f5f9;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transform: translateY(-3px);
+}
+
+.product-img-container {
+    height: 180px;
+    position: relative;
+}
+
+.product-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-details {
+    padding: 15px;
+}
+
+.product-details h3 {
+    font-size: 1rem;
+    margin-bottom: 5px;
+    color: #0f172a;
+}
+
+.product-details p {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.product-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 10px;
+}
+
+.price {
+    font-weight: 700;
+    color: #f59e0b;
+}
+
+.stock-info {
+    font-size: 0.8rem;
+    color: #94a3b8;
+}
+/* --- TABLEAU STYLE SaaS --- */
+.zeflow-style-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    font-size: 0.9rem;
+}
+
+.zeflow-style-table thead th {
+    text-align: left;
+    padding: 15px 20px;
+    color: #94a3b8; /* Gris clair comme sur l'image */
+    font-weight: 500;
+    border-bottom: 1px solid #f1f5f9;
+    text-transform: none;
+}
+
+.zeflow-style-table tbody tr {
+    border-bottom: 1px solid #f8fafc;
+    transition: background 0.2s;
+}
+
+.zeflow-style-table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.zeflow-style-table td {
+    padding: 12px 20px;
+    vertical-align: middle;
+    color: #1e293b;
+}
+
+/* Cellule Produit avec Image ronde/carrée douce */
+.product-cell {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.product-cell img {
+    width: 35px;
+    height: 35px;
+    border-radius: 8px;
+    object-fit: cover;
+    background: #f1f5f9;
+}
+
+.product-name-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.p-name {
+    font-weight: 600;
+    color: #334155;
+}
+
+.p-category {
+    font-size: 0.75rem;
+    color: #94a3b8;
+}
+
+/* Prix et Stock */
+.p-price { font-weight: 600; }
+.p-stock { color: #64748b; }
+
+/* Badges de Statut Style Image */
+.badge-zeflow {
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.status-done {
+    background: #ecfdf5;
+    color: #10b981;
+}
+
+.status-need {
+    background: #fff7ed;
+    color: #f59e0b;
+}
+
+/* Bouton Ajouter */
+.btn-add-new {
+    background: #7c3aed; /* Violet comme sur l'image */
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+/* ================= RESPONSIVE ================= */
+
+/* TABLET */
+@media (max-width: 1024px) {
+    .main-content {
+        padding: 20px;
+    }
+
+    .topbar {
+        padding: 15px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .user-info-top {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .table-section {
+        padding: 15px;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 500px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+
+    .main-content {
+        padding: 10px;
+    }
+
+    .card p {
+        font-size: 1.4rem;
+    }
+
+    .topbar h1 {
+        font-size: 1rem;
+    }
+}
+/* Conteneur parent pour positionner le menu */
+.table-actions {
+    position: relative;
+    display: inline-block;
+}
+
+/* Style du menu déroulant (Dropdown) */
+.dropdown-action {
+    display: none; /* Masqué par défaut */
+    position: absolute;
+    right: 0;
+    top: 100%; /* S'affiche juste en dessous du bouton */
+    background-color: #ffffff;
+    min-width: 150px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border: 1px solid #f1f5f9;
+    border-radius: 10px;
+    z-index: 1000;
+    padding: 8px 0;
+    margin-top: 5px;
+    animation: fadeIn 0.2s ease;
+}
+
+/* Liens à l'intérieur du menu */
+.dropdown-action a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    color: #475569;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+/* Hover sur les liens (sauf suppression) */
+.dropdown-action a:hover {
+    background-color: #f8fafc;
+    color: #7c3aed; /* Violet BABALI */
+}
+
+/* Style spécial pour le bouton Supprimer */
+.dropdown-action a:last-child {
+    color: #e11d48; /* Rouge */
+    border-top: 1px solid #f1f5f9;
+    margin-top: 5px;
+}
+
+.dropdown-action a:last-child:hover {
+    background-color: #fff1f2;
+    color: #be123c;
+}
+
+/* Petites icônes */
+.dropdown-action i {
+    font-size: 0.9rem;
+    width: 15px;
+    text-align: center;
+}
+
+/* Animation d'apparition douce */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,32 @@
+/BABALI
+│
+├── /assets             (Fichiers statiques)
+│   ├── /css            (style.css, bootstrap.min.css)
+│   ├── /js             (scripts.js, validation.js)
+│   └── /img            (logos, icônes)
+│
+├── /config             (Configuration système)
+│   └── db.php          (Connexion PDO à la base de données)
+│
+├── /includes           (Composants réutilisables)
+│   ├── header.php      (Menu de navigation selon le rôle)
+│   ├── footer.php
+│   └── functions.php   (Helpers : formatage prix, dates, etc.)
+│
+├── /auth               (Authentification)
+│   ├── login.php
+│   └── logout.php
+│
+├── /actions            (Logique PHP - Traitement des formulaires)
+│   ├── /admin          (Ajout produit, gestion fournisseurs, etc.)
+│   ├── /vendeur        (Création commande, gestion clients)
+│   └── auth_check.php  (Vérification des sessions et rôles)
+│
+├── /views              (Affichage - Pages HTML/PHP)
+│   ├── dashboard.php   (Tableau de bord dynamique) [cite: 55]
+│   ├── /produits       (liste.php, ajouter.php) [cite: 25]
+│   ├── /commandes      (liste.php, creation.php, facture.php) [cite: 46, 52]
+│   ├── /stocks         (mouvement.php, alertes.php) [cite: 42, 43]
+│   └── /utilisateurs   (gestion_users.php) [cite: 30]
+│
+└── index.php           (Point d'entrée / Redirection vers login)

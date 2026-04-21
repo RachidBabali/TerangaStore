@@ -1,0 +1,96 @@
+:root {
+    /* Couleurs que tu peux modifier ici */
+    --primary-gradient: #7c3aed; /* Bleu nuit */
+    --accent-color: #ffffff; /* Vert Émeraude (très moderne) */
+    --text-light: #f8fafc;
+    --sidebar-width: 260px;
+    --transition: all 0.3s ease;
+}
+
+.sidebar-admin {
+    width: var(--sidebar-width);
+    height: 100vh;
+    background: var(--primary-gradient);
+    color: var(--text-light);
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+    position: fixed;
+    box-shadow: 4px 0 15px rgba(0,0,0,0.2);
+}
+
+.sidebar-logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--accent-color);
+    text-decoration: none;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.sidebar-role {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.7;
+    margin-bottom: 2rem;
+}
+
+/* Design des liens du menu */
+.sidebar-nav ul { list-style: none; padding: 0; }
+
+.sidebar-nav li { margin-bottom: 0.8rem; }
+
+.sidebar-nav a {
+    display: flex;
+    align-items: center;
+    padding: 0.8rem 1rem;
+    color: var(--text-light);
+    text-decoration: none;
+    border-radius: 12px;
+    transition: var(--transition);
+    gap: 12px;
+}
+
+.sidebar-nav li.active a, .sidebar-nav a:hover {
+    background: rgba(16, 185, 129, 0.15);
+    color: var(--accent-color);
+    transform: translateX(5px);
+}
+
+.sidebar-nav i { font-size: 1.2rem; }
+
+/* Footer & Avatar */
+.sidebar-footer {
+    margin-top: auto;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.avatar-circle {
+    width: 45px;
+    height: 45px;
+    background: var(--accent-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #0f172a;
+    box-shadow: 0 0 10px rgba(16, 185, 129, 0.4);
+}
+
+.u-name { font-weight: 600; font-size: 0.9rem; margin: 0; }
+.u-status { font-size: 0.7rem; color: #4ade80; margin: 0; }
+
+.logout-link {
+    color: #ef4444;
+    font-size: 1.3rem;
+    transition: var(--transition);
+}
+
+.logout-link:hover { transform: scale(1.2); }

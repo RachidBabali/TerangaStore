@@ -1,0 +1,174 @@
+/* --- Variables mises à jour --- */
+:root {
+    --header-bg: #7c3aed; /* Ton violet BABALI */
+    --accent: #f59e0b;    /* Orange pour les contrastes */
+    --danger: #e11d48;
+    --text-muted: #e0e7ff; /* Un blanc-bleuté pour mieux lire sur le violet */
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7fe;
+    color: #1e293b;
+}
+
+/* --- Header Violet BABALI --- */
+.admin-header {
+    background-color: var(--header-bg); /* Applique le violet ici */
+    color: #fff;
+    padding: 0 5%;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    /* Ombre portée violette pour plus de profondeur */
+    box-shadow: 0 4px 20px rgba(124, 58, 237, 0.3);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.header-main {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* --- Menu de Navigation --- */
+.header-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.header-menu a {
+    color: var(--text-muted); /* Couleur claire sur fond violet */
+    text-decoration: none;
+    font-size: 0.92rem;
+    font-weight: 500;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    position: relative;
+}
+
+.header-menu a:hover {
+    color: #fff; /* Blanc pur au survol */
+}
+
+/* Soulignement orange BABALI */
+.header-menu a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--accent);
+    transition: var(--transition);
+}
+
+.header-menu a:hover::after {
+    width: 100%;
+}
+
+/* --- Badges de Notification --- */
+.badge-notif {
+    background: var(--danger);
+    color: white;
+    font-size: 0.6rem;
+    font-weight: 700;
+    min-width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: -5px;
+    right: -12px;
+    /* La bordure utilise la couleur du header pour un effet de découpe */
+    border: 2px solid var(--header-bg);
+}
+
+/* --- Section Utilisateur --- */
+.user-badge {
+    background: rgba(255, 255, 255, 0.1); /* Plus visible sur le violet */
+    padding: 8px 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.85rem;
+    color: #fff;
+}
+
+.logout-link {
+    font-size: 1.2rem;
+    padding: 10px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+}
+
+.logout-link:hover {
+    background: var(--danger);
+    color: #fff;
+    transform: translateY(-2px);
+}
+/* --- Section Utilisateur Rectifiée --- */
+.header-right {
+    display: flex;
+    align-items: center; /* Aligne le badge et le bouton sur la même ligne horizontale */
+    gap: 15px;
+}
+
+.user-badge {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 0 16px;     /* On enlève le padding vertical pour utiliser height */
+    height: 42px;        /* Hauteur fixe pour l'alignement */
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center; /* Aligne l'icône et le texte du nom */
+    gap: 10px;
+    font-size: 0.85rem;
+    color: #fff;
+    white-space: nowrap; /* Empêche le nom de boutique de revenir à la ligne */
+}
+
+.logout-link {
+    text-decoration: none;
+    font-size: 1.1rem;
+    width: 42px;         /* Même hauteur que le badge pour un alignement parfait */
+    height: 42px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Centre l'icône Power dans le carré */
+    cursor: pointer;
+}
+
+.logout-link:hover {
+    background: var(--danger);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(225, 29, 72, 0.3);
+}
